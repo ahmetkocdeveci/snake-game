@@ -1,0 +1,16 @@
+name: Windows build and test cases
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and verify TC-001 through TC-009
+        shell: powershell
+        run: ./scripts/test.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Snake-Game-Windows
+          path: |
+            dist/Snake_Game.exe
+            dist/Snake_Game.exe.config

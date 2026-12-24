@@ -1,0 +1,13 @@
+.vs/
+**/bin/
+**/obj/
+Backup/
+dist/
+*.suo
+*.user
+~$*
+UpgradeLog*.htm
+.env
+.env.*
+*.pfx
+*.key
